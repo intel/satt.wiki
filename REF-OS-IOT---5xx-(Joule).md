@@ -49,8 +49,7 @@ Recommend way of tracing is use SSH connection. Prepare 5xx SSH connection to wo
        Give kernel modules path: <your build environment kernel modules path>
 
 You will need to find and give your kernel modules path, but use this as a hint:
-
-    /home/myuser/codes/REF-OS-IOT/build/tmp-glibc/work/intel_5xx_64-refos-linux/full-image/1.0-r0/rootfs/lib/modules/4.4.41-yocto-standard
+> /home/myuser/codes/REF-OS-IOT/build/tmp-glibc/work/intel_5xx_64-refos-linux/full-image/1.0-r0/rootfs/lib/modules/4.4.41-yocto-standard
 
        Path found and looks valid!
 
