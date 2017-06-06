@@ -49,7 +49,7 @@ Recommend way of tracing is use SSH connection. Prepare 5xx SSH connection to wo
        Give kernel modules path: <your build environment kernel modules path>
 
 You will need to find and give your kernel modules path, but use this as a hint:
-/home/myuser/codes/REF-OS-IOT/build/tmp-glibc/work/intel_5xx_64-refos-linux/full-image/1.0-r0/rootfs/lib/modules/4.4.41-yocto-standard
+    /home/myuser/codes/REF-OS-IOT/build/tmp-glibc/work/intel_5xx_64-refos-linux/full-image/1.0-r0/rootfs/lib/modules/4.4.41-yocto-standard
 
        Path found and looks valid!
 
@@ -64,6 +64,27 @@ You will need to find and give your kernel modules path, but use this as a hint:
        Give another kernel path: <your kernel build path>
 
 Look for your <kernel build path> like in this example:
-/your-sw-builds/REF-OS-IOT/build/tmp-glibc/work/corei7-64-intel-common-refos-linux/linux-yocto/4.4.41+gitAUTOINC+271b0c8d51_a249f6388a-r0/linux-corei7-64-intel-common-standard-build
+    /your-sw-builds/REF-OS-IOT/build/tmp-glibc/work/corei7-64-intel-common-refos-linux/linux-yocto/4.4.41+gitAUTOINC+271b0c8d51_a249f6388a-r0/linux-corei7-64-intel-common-standard-build
 
+       Hint: folder which contains kernel sources
+       dir   - arch
+       dir   - drivers
+       dir   - include
+       file  - Kbuild
+       file  - Kconfig
+       dir   - net
+       dir   - scripts
+       Give another kernel source path: <kernel sources path>
+Look for your <kernel sources path> like:
+    /your-sw-builds/REF-OS-IOT/build/tmp-glibc/work-shared/intel-5xx-64/kernel-source
 
+    Select target paths:
+
+       Hint: folder which contains all other binaries e.g. *.so
+       dir   - etc
+       dir   - lib
+       dir   - usr
+       dir   - var
+       Give another target build path: <build rootfs path>
+Look for build path which contains all the binaries which end up in to the device, yocto useally something like this:
+    /your-sw-builds/REF-OS-IOT/build/tmp-glibc/work/intel_5xx_64-refos-linux/full-image/1.0-r0/rootfs
