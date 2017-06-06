@@ -46,7 +46,24 @@ Recommend way of tracing is use SSH connection. Prepare 5xx SSH connection to wo
        file  - modules.dep
        files - modules.*
 
-       Give kernel modules path: 
+       Give kernel modules path: <your build environment kernel modules path>
 
+You will need to find and give your kernel modules path, but use this as a hint:
+/home/myuser/codes/REF-OS-IOT/build/tmp-glibc/work/intel_5xx_64-refos-linux/full-image/1.0-r0/rootfs/lib/modules/4.4.41-yocto-standard
+
+       Path found and looks valid!
+
+       Hint: folder which contains vmlinux and System.map files
+       dir   - arch
+       dir   - drivers
+       dir   - include
+       dir   - kernel
+       file  - System.map
+       file  - vmlinux.*
+
+       Give another kernel path: <your kernel build path>
+
+Look for your <kernel build path> like in this example:
+/your-sw-builds/REF-OS-IOT/build/tmp-glibc/work/corei7-64-intel-common-refos-linux/linux-yocto/4.4.41+gitAUTOINC+271b0c8d51_a249f6388a-r0/linux-corei7-64-intel-common-standard-build
 
 
